@@ -9,8 +9,8 @@
 ## Business Question
 > *Which customers are most likely to leave — and what should the business do to keep them?*
 
-## Live Demo
-🔗 [View Live App on Streamlit Cloud](#) ← add your link after deploying
+## 🔗 Live Demo
+👉 [Try the Live App](https://shreya-churn-predictor.streamlit.app)
 
 ---
 
